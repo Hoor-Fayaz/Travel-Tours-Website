@@ -1,0 +1,581 @@
+* {
+    margin: 0px;
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.logo img {
+    max-width: 85px;
+    height: auto;
+
+}
+
+.logo img:hover {
+    transform: scale(1.2);
+}
+
+nav {
+    position: relative;
+    /* margin: 270px auto 0; */
+    width: 590px;
+    height: 50px;
+    background: #ffffff;
+    font-size: 0;
+    box-shadow: 0 2px 3px 0 rgba(0, 0, 0, .1);
+    margin: 0px 450px;
+    border-radius: 8px;
+    display: flex;
+    gap: 20px;
+
+}
+
+nav a {
+    font-size: 15px;
+    text-transform: uppercase;
+    color: rgb(235, 102, 0);
+    text-decoration: none;
+    line-height: 50px;
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav .animation {
+    position: absolute;
+    height: 10%;
+    bottom: 0;
+    z-index: 0;
+    background: #6ab7f6;
+    border-radius: 8px;
+    transition: all .5s ease 0s;
+}
+
+nav a:nth-child(1) {
+    width: 100px;
+}
+
+nav .start-home,
+a:nth-child(1):hover~.animation {
+    width: 100px;
+    left: 0;
+}
+
+nav a:nth-child(2) {
+    width: 110px;
+}
+
+nav a:nth-child(2):hover~.animation {
+    width: 110px;
+    left: 100px;
+}
+
+nav a:nth-child(3) {
+    width: 100px;
+}
+
+nav a:nth-child(3):hover~.animation {
+    width: 100px;
+    left: 210px;
+}
+
+nav a:nth-child(4) {
+    width: 160px;
+}
+
+nav a:nth-child(4):hover~.animation {
+    width: 160px;
+    left: 310px;
+}
+
+nav a:nth-child(5) {
+    width: 120px;
+}
+
+nav a:nth-child(5):hover~.animation {
+    width: 120px;
+    left: 470px;
+}
+
+
+.offerstag {
+    text-align: center;
+    margin: 40px;
+
+}
+
+.offerstag :first-child {
+    font-size: 50px;
+    color: orange;
+    font-weight: 800;
+    font-family: 'Fredoka One', sans-serif;
+    line-height: 80px;
+}
+
+.offerstag:nth-child(4) {
+    font-size: 25px;
+    color: #6ab7f6;
+    font-weight: bold;
+    font-family: 'Fredoka One', sans-serif;
+
+}
+
+
+
+
+
+
+
+.body {
+    height: auto;
+    width: 1500px;
+    display: flex;
+    margin-left: 12px;
+    background-color: rgba(239, 226, 226, 0.821);
+}
+
+.body .tour {
+    height: 300px;
+    width: 300px;
+    background-color: black;
+    margin: 10px;
+    position: relative;
+    overflow: hidden;
+    /* Ensure the image doesn't overflow the container */
+}
+
+.tour img {
+    height: 100%;
+    width: 100%;
+    transition: transform 0.7s ease-in-out, opacity 0.7s ease-in-out;
+    transform-origin: center center;
+    display: block;
+    /* Ensure the image takes up the full space */
+}
+
+.tour:hover img {
+    opacity: 0.5;
+    transform: scale(1.2);
+    /* Zoom the image on hover */
+}
+
+.overlay {
+    position: absolute;
+    display: flex;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    /* Semi-transparent background */
+
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    pointer-events: none;
+    /* Ensures the overlay doesn't block hover events */
+
+}
+
+.tour:hover .overlay {
+    opacity: 0.5;
+    /* Make the overlay visible on hover */
+
+}
+
+.text {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.text button {
+    padding: 8px;
+    font-weight: bold;
+    color: black;
+    background-color: orange;
+    border: none;
+}
+
+
+
+
+
+
+.section {
+    height: 700px;
+    width: 1520px;
+    /* border-radius: 200px; */
+    /* margin: 20px; */
+    align-content: center;
+    background-image: url(neelum-valley.jpg);
+    background-size: cover;
+    background-position: center center;
+    overflow: hidden;
+    position: relative;
+
+
+}
+
+.section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url(neelum-valley.jpg);
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+    transform: scale(1);
+    transform-origin: center center;
+    animation: zoomIn 30s infinite;
+}
+
+@keyframes zoomIn {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.4);
+        /* Adjust zoom level */
+    }
+}
+
+.section .tagline {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+
+}
+
+.tagline h1 {
+    font-weight: bold;
+    color: white;
+    font-size: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.tagline h3 {
+    color: lightgray;
+    font-size: 40px;
+}
+
+
+.motivation {
+    margin: 60px 0px;
+    height: 1000px;
+    background-image: url(https://akhtartravel.com/wp-content/uploads/2024/03/akhtar-travel-islamabad-pakistan-malaysia.webp);
+    background-size: cover;
+
+    background-position: center center;
+    overflow: hidden;
+    position: relative;
+}
+
+.motivation h1 {
+    color: whitesmoke;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 70px;
+    margin: 60px 80px;
+}
+
+.motivation p {
+
+    width: 400px;
+    margin: 0px 100px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.motivation p .prominent1 {
+    color: #6ab7f6;
+    font-weight: bold;
+}
+
+.motivation p .prominent2 {
+    color: orange;
+    font-weight: bold
+}
+
+.motivation button {
+    background-color: orange;
+    padding: 13px 30px;
+    margin: 30px 220px;
+    color: white;
+    border: none;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.motivation button:hover {
+    cursor: pointer;
+    background-color: #6ab7f6;
+}
+
+
+.package_heading {
+    width: 340px;
+    border-bottom: 4px solid orange;
+    margin: 0px 10px;
+    padding: 10px 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+
+}
+
+.packages1 {
+    width: auto;
+    background-color: rgba(239, 226, 226, 0.821);
+    padding: 40px 100px;
+    display: flex;
+    gap: 40px;
+
+}
+
+
+.packages1 .nth-p1 {
+
+    height: 400px;
+    width: 400px;
+    background-image: url(https://travelandtours.pk/wp-content/uploads/2020/05/weekend.jpg?id=1634);
+    background-size: cover;
+    background-position: center center;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease;
+
+
+}
+
+.nth-p1:hover {
+    transform: translate(0, 20px);
+}
+
+.packages1 h1 {
+    width: 200px;
+    background-color: rgb(0, 0, 0);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    padding: 10px;
+
+}
+
+.packages1 .nth-p2 {
+    background-color: #d55454;
+    height: 400px;
+    width: 400px;
+    background-image: url(https://travelandtours.pk/wp-content/uploads/2019/10/17425144_10154228488562657_5281140959629477008_n.jpg?id=1185);
+    background-size: cover;
+    background-position: center center;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease;
+
+}
+
+.nth-p2:hover {
+    transform: translate(0, 20px);
+}
+
+.packages1 .nth-p3 {
+    background-color: #d55454;
+    height: 400px;
+    width: 400px;
+    transition: transform 0.3s ease;
+    background-image: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhUQExIVFRUWGBcWFxUVFRUVFRYVFRUWFxYVFRcYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OGxAQGi0mHyUtLS0vLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIALcBEwMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAAAQMEBQYCBwj/xAA9EAACAQIEAwYDBgQGAgMAAAABAgADEQQSITEFQVEGEyJhcYEykaEUQlKxwfAHI9HhFWJygpLxY7IWJDP/xAAZAQADAQEBAAAAAAAAAAAAAAAAAgMBBAX/xAAnEQACAgICAgEEAgMAAAAAAAAAAQIRAxIhMUFRBBMyYXEUIoGR8P/aAAwDAQACEQMRAD8A7w1GWmHoR7DYLylpQwU8uz0aI1GhJ1HDSZQwkm08PAwgJhpITDyypUI8uHEBHJIrVw0eTDSxFETsUo2rEeREJMOI4uHkru50EjLGxXkGBSjirHMkXLKLGybnYgE7haEtGDQjC0LRYR9UAlosITaQBCEJoBEiwgAkIsSYwCFoQiugCES8DMbQBOSYGcsZOTGSEJjTvOmMaeRbKRQ29SRnqHlHHUxMpk2VQ13rQiFW6QmDEPD8PkylhLSxSjHlpwUGLLKQqdCPpRkkJOwsrHESeQZWnHAs7hLxxIk5WJli2iwlVFIwS0IsJtIBIsITQCEIQAIQhAAhCEACEIXgAQhCABCEIAEIRJgC2iWgTEBmWgGatcCd03VtpziEvOKNC05rkpUUqOpIyCcmmJWjjVI4o4JczVFp945A8CAkBQx/Eb3A6CTRVBJUEEi1wCLi+1xylHr6FpjjBQLmwETw+UreN4dKtF0bYqdt72mE4D2wq1KuEoqgCVDUWoTzyDQqCbrtz6ybmr6HUG0el3TyhKt8dRBsaiA9CwhF3X4N0ZLp1DH1eMII8II1jgadho2J0I6ZNo7vFvOJ1HswUGLeJCMmYLeESLGRgQhCMgFhCE0AiRYQAQmcm87hEcL8gNaxcpjkIv0vybZwAZ0LxYRlCjAhCEcAhEhMsBYkITGwCVvaDiyYWg9d/ujwr+JvuqPX+ssSZ4L/ABC7SNiqzBWbu1JyC5y2Gga3mNfeTk/A8IWXNDtYuBwZqq61sdjGNVyLMKYbRA1uajZeRJ5aHTdnOA4vDYJqiFWxuIYVahrE6E7Kx38Kk6dSZlv4RcDFes+NqpdaVlpEjQ1N8w81H1YdJ7EZOSvgdyp8GF7T8IxOJpCkaop1VGf+WWAZh90ne0ruz3ZJsN3dWtX1ps5qC91JcEKtyfD8XQcp6QVHSU3anggxeHqUAxplxbMP1HMSDxuuykcq9Gbx/COHGoScHmJsSRRzgkgH4rG+8Jmq3G+MYQ/ZbUm7oBQ2UG4sLEksCTYwi6P2Pt+D1pRHRG1jglURZ0J1EE6joRixZzFBjpinUIkWajAixIsdMwIQhNsAixIRrAWEITQCEIQAIQhAAhCEACJFiQAIQhFYBEMWJeI2A1iicjW3yn8jPm/7GKlVEvlDsi3AvbMwFwPefRHF6mWhWa5Fqbm43FlOongvB2Y4qiL699StfUA94ttDJp8l8fTPeuF8Op4eklCkuVEFgOfmT1JNzfzkqES8WyYGNuLzpmlL2i7Q08LSNQ+NvuotszEmwAiSkh4xb6IGM7E4aq7VGNUljc/zX/rCLh+2FIqC9OqjW8S92xsel7awkdoltJ+jRKY4JHVo4Gjpk2h4TqNB4oePYjQ7FjWeLnm7GUOXixvNDNN3MocixvNDNN+oZQ5FjeaLmjLIjKO4Tm8Lx1NBR1FnN4XjKaMOoRIsdMAhCE0AhEiXiuVALCc3iZpKWVG0dRLzktOS0k8xtDl4hMazRM0R5GxtSn7a4rJgqx/EuQf7yFP0Jni/C2/+1RP/AJaf/uJ6f/Emt/Jp0+rFj6KLfm0867NUM+MoL/5aZ/4uGP0BjQfDZeMaie8lomacZpyWk7JaiuAQQdjIL8Lokhsi3AsDblJZM4YxXT7KRtdMb7hOkIB4ROB/7GE7EdvErqtGu1q48OYgBahvYWts3l/1NwK88t7e8BV74/DqUrKQ1QKdGA+/bkw0uel5P4B2+zInfDcAd4OTDQhx9bjrOuWPyhVKz0UVp2KkoqfFwwzKQw6ggj6Tg8WPSLowbRog8XPM3/jLdJw3F6h5CGjM4NR3k6DzKDitXyjtPjFQbgGZowpGoBihpnl42fwxG4y3JfrMcGGpos06zTNji7/hnX+Kv+ETNWH0/wAmjDRQ0oE4m3NY8mPY/dmUzPpF1mkfE8RpU/8A9KiJ/qYC/pfeYXtF21C5qVFtdjUFiAeYXl7/APc8+xmIznMXZ2PMtc69bxN3dI6sfwG1cnR7theNUKhslVG1tYML39N5Ygz534fi2putS/wm9p63wbtBmTvL3p2v6W+Ie3Ty+bwyyi+TM/wXFXDk14hK7AcYpVQGDaHYnTaSK2NRfvA+hnXHNBx2s4Himnq1yPkxstI329TziDEgzkyZduhliku0SC05LTgVAZk+2naxcGo0zM2iqOvn0EjyUhj2ZqcRikRS7sAo3JmM4x/EfD01/klajeug9SNPleU/ERicdQoKzmmKtSzhRr3Ypl2Avz+Af7ucp+1vZPD06Waj4XHK97j985XHFSVs6HgUHXbH6n8VcTe60qRG9iGuN763HlJND+LjCwqYYX+8A1vlv5Tyyo9gV531/ftGWnWsEDmeT8HsPE+N0+I/zKJNlWxRhZk5nMPMk6jTSQP4f4MtxBb/AHA7/IZR9XE8+4DxVsPVWoNtmHVD8QPXT5Gex/w9oD7TWfrTFj5MwP6CJKGvA6lcDdkRjF4lKSNUdgqqCSSbAAbkxx8QgbIWGbpfWVfHK1BkZKjU9LaVGsl22B9ekhJUZBW+SbhsUlRQ6MGU7EG4kDj3F1oKwAJfKSoANtB947CYjjtM8NejWD5MK+tTD0mABqkNc0wfu3sTb1jXAf4jZlWnWpDxOc1R3CrlJuFAsSxAsLc7TNZNcFFqnyS8P/Em6g/Y6u2tgLX5jXzvCWFftthlYhaKEcjmUX9raQhoP/gy1ehxWqxXvKNJDcaeK4PqpJ0lRW7L4zDpdCtZdyEuGHs3xD39ozT7UVun1jn/AMnrNpoPedtnFbIGH409Fvhem3mCv0sLzSYHta2lyG9QP0lNU4hUcFXKMp5EXH1lZWwXNGA8iTb2O4i7RKJvyej4btFSb4lK+Y8QlnQxlF/hqL6E5T8mtPIKeOqU/i/t85d8C4kKlVRbbxEem31ImqLb4BuNWemugGjELfbMQL/Oc1GVTYkexB8/1EpF40UOVrK3O75jf/cBb8pNPc1fBUOUvqKimzXXT0OhHLpLywccEVk9k0V06xxa6dZm+JdlMUtjQqCsp5FlRx8zlI97+UoMRgsfTazUa3spYexW4M5mpLwWTT8npCOnUR3vE6ieXtj666NnQ9HVlP1kzAYuow8Tk+nMc5GWWisYWeiriqfWU3bXjxoUMlL46lxm/CvMjzN7fOVi1EWm1Vy2VFLGx1Pl73AmF4hxU16hqVNgLIo2Cjp/X+piRyOfSLxxKPLGnqsNxvzve/ntpHbrYXNz1v1HISqxePveRvtJItLLC2jf5MYuuy5rN9DbrvrNV2O4qQr0r6aHz10P5TCpi/D8r+m0seBY3u6t76EH6i0lkxvU6sWeLdeGew8Bx6tSRMoBQsDbbKSSp+envJ9bEqJkOzWI0rHe+UD3N/0krH1jbSccsuvBWWCLm3f/AHZetjafURilxRL2zfWY0F73JnLq14LMyUoRRvzxYKCc0804y32vHorEtry+FEW5Zm+UtaKm41F5E4tgwinJq9ayEg2tS+/r5/oesZZrYkca8FvxHjKrh63csM1AZqegsTe720vay2/6mZ4r2gD0v5d7sLte1weYJkztDhMOxYZyrBFPhNrki1RWXnvvzBMx3EsKtLRHNz56ec68Si0kTyqUXKXgpqjkkk85zeDC0Sd6PIbYoaet9k+PjDYelVKlu8phNNwU2/KeRTZ8Jxq/YEV0bwVHs2mU5iTYa3uLyOdf1K4Xy0X3aXtRWxOWw7vIcylCe8vt8XLSUNbir1LpWGfMSTmAYi+7H/NYAeQ0k2oBkDLbXU3I0kbD4vXYa9Bf3JnCpeaLO/ZWcX45UdRRuxpquRQbaLcG3UagfKVJcgDX4dQOnpJuNxg7xwFuToOX0jC4BgCzMFXmd/adkKSXghK2+xF4nUH3vpCMmmnUGEeo+hbl7JaIekep0PISE2I085Iw2IzWiSTodUSTpzEMNUzm36TklecdoVEXYSb6GS5ExdMgWuLReAoiVQ7EWIym1tL2INjpuBIXFWZiLbSJhqL352lcdpXYkquqPShXpP8AySwcAAAlddup/SM8XQrRug1pHOLc1GjD/jc+0zdAsqjKbkfOWmC42WIVxbcW1287zsx5oz6JyxtFtwfEmol1JW+mYtoF+8evzmhwGJp+Hu/HyzMNFHkp1Y+fnPO8TgmpMchPdk3NjbTofKXHDuPJSXTxf5FI1OwBvsNtZRiUbnimHXEd3SdtDm0OxGmZsvIjSx5X85QVOCDD/E5KjZlTMu/W+nuB7xynj6jVqTMylhTa+X4RmcZlA8gBH+JcMxOUvSxJXN91gCN9ltYgWvOXP8eM+Wjow5XEbxYoDDvc5w4K2C5b35g3OnOeS8RpvTJDczYHqOXppPRMVRq4fLSqU1Ksd6Qt4jYWK8tZRcXbCVQabMwZSRyBUi9wQee4nLDF9J9cHXKayRpPkw5heWmL4OyguhzpyYfrbYyvejadKkn0cUsc49oRWtNN2SwNKu5p1H7vIC+bS5QAkhb872mXKmPUqrgi17jYjceUTLDaNJlcGXSVtHrPC+IYM2o0KovyuGGZv9TDeSMUpG/ynlJxdQHOQL73yLe/WeocIq1a2HAZS7I2UshaoDdFa5I0B8W2lrTy83x9eUenDOpJnDUyREo4e5tJVag6C7I6jzUgflGKWMCnf6yDgzN02OfZrfqdD7CKlK4Lm3hF9tNBpHVxSsAMyk+nPpJGIosiF6ilV5kj9JmrKLwYfinGVqPVqZCGO9rW1JA232mTxNfM19pfY/GU6TOQQ5YpYC9hk1udNrmZnEVLsTa1zoJ62CN80cny5qNRTGqpuY3aLCdh5bdhLjhGc02UN4S1ivIEBSGHnqRKaXPZ+qAKispIIG3I6/2ks32DY3yaKthE7oFj0A15mVRY03KKSV2BHU9IziMYQuQ6ZDcA/eM6qY+pluVFjzttOWMGirkSa+ApIc1rn1JN5UY59coOl9R5+csKWGc/zCxB5qY5iMIrbiNGSi+XYr5KAp5fWEtv8NTqfnCV+rESmVYAj9ICNq46SQjjpGkxkkOJOlU32gr+Ue73ykW2USQ4gkkKLSIHkmjeSkh0yXhsMN53iaQ9D1G8ZSuwjNXEExI3do2XRZ4FyoCVGuOTHQ2O4YfrOsZwoXzUzY8tiD85TNWPMybgOJFdCSR9Z3Y/k0qn/sg4eifha3cojEk92SHJH3X+I+xsfYzSUa9R8qI5HmDcgeXSZ2tj6TKWUEi1ipFyb6HTnIOBrd2QuZu7OinW63+6wnUskX0xHBm0xaU2VAuyMVJJvmNtTMd2uwF8wUDWqMoA3dl8dz0DF9PWaXhudaRypnJqEgHQWHMkechcfw7ih3m1Q1AyhASA2wAJ8j9ZsugiuTzrD1qlKo1JCSCSpXry+c1XZvidHLlZQXuc2b4t/PlMxhwaWJVn+64zH31v853TwnfYoolwMx2NjYdJzSxqX7LY8rh+j0VcPh6mpRT7CFTgmGcWNJPlY/SZ8rXoGzi4vpY+L36ydhONddfPnec8oSh2dkZxmuGI3YqlnDI7AA3KN4lI5jXUfWbTg+GSigSmQo38N0IPmuqn5G/lKPDcYQ8/nOq/GAvL3EeOVxFlgUjU06ynVwt/xJdS3PxAG15V8S4Vhaj95Z101VCqgnrsbGUw40trgzhuO25Rck9+wjhUejR4WrTojLSphP8ANu59WOvy0kXG1g18xvfe8ozxnNKrGY1xciL0qQ2ozxfBU0fwgAHa3I6zE4g3JPQ2l5xCu7ak6AE/v5yro4bNRqP+Gx+th+bfKWx8cs583PCIBhHK6WYgajl6HURuXONhL3sjXC1HuL3Tb0YSilx2TI+0BTfxKw09L/pJZ1eNjY/uRqhhKT3cplN925+krOKOMqrYWHlrNKtFbBAL8h6mM8T4UQOV72tuPeeZCdS5OyUHXBjvtVVb6ZgRbzjy8SU3zDLYc+Z6CW73YBMoGXnbW/nM9xMKGOx69Z1RqbpohJOI4OKL0ESV/e9QnvCV+lH0JsdKLx+mutpFQ2kinUGhGkaRiJ2ESzqWRmQFc9tPCTb4uUdx1MJWqUxqqsVB6gHT3taO8JxDXqBXVb0yGVwSKi7lBYb6X5bSR9qXuXz2NVlVQSnJG0N+pW2pHKQbdlUuCtVY9TqESMah6RxX8pjQJkgYo85wXBnOScVHW0xRXga35EVlB3k7DVEPKVNKxMl0tdBNnEWMiz8PSPhl0FpW5zpHajlbSGrLKRuOyNI1FZTUsFYKtzfTLcgXljxRUY5Rqq++oGp+UzfY896KqEaeHU8mOYD3P6S6q0u78DkgHQHfTpYz1fjSbgrOXIltwZ2vwIVSxy2Bvy389PaReGdkTTdmfW5062m/w2HWwy5vcCO4laNIZqlRVHVmAl2ldk9mZqrw1aaWRb1G0XS9r6XlPjOyjJTQUz476nrfU3mixHarCUzennrNsMo0t/qOkhnjeKrG1OitMf5jc/lBpM1Nox3EKFWkCSug5yFh+PsuhWb5sBUIzV6gP+VV3kE8EpsfhHykX8eL6LL5EkZF+OX1tadJxq/K/tLvtJgaVEU0sAxbOdOQBt+R+km8I4bTZguUeNNP9S/szP46N/kyKTB1KtU2VLbnxeEG37+kiDGu6O+gyGxXntffrN+/D1qUioFmXpobbHUazA8Jo91VrYUkA5gVLKGuLEeWtrfWSy4tFa6K4s27SKiviWqG21+Xly/frF4lV7tBQG/xP+gko01w4Zycz3IW+1+RtKJ3LEsTcnUmbFJ/ojkbjw+xLwgYkqc4sl8Ie1amdvEPrpIkk8MpZ6qLe2o1G4N7A/MiLP7WND7kej0WCJz1JF+frIWNrDLZX11OumvkZE4rj20TuyzADNk+EHmQfrKbG4xyAbEC3MWnmQxN8nZkyJcIs6OJOQi9jtc/nM3jXuctwbXObnO6tZjrqL+wuJGpEZgW23PX+87MePV2c8p3wMGEmvRW/wAa/WEtsierI6tHEaRwOUfVbcoNAi5wLUWRR4kqXN27wAMLEgWI8J5eflGRjGptzuNPEBe3mD5TnALTsc636AHX38vSR21Nz/XSR1TbK20iXTr5tbR1AD5SJhWt6SVVGum0SSpjJ+wYmKKIMYrsQZ19oBXTRh56GZq/BlryO0KQBnQZVaRKdYyVYHeZJezUyca40UCOP8NrXkelUUctY5nJ2kqHs23Y3CZcLUcixdtPSmBY/Mn5Sn47xhixRVJIt5jrNZ2dp5MLRVtbqGa/POS9vkQI6op97VpMi3FnQ2AJQ2FvY2+c9TDGoJHPN8mFwFHHVNe+amNrJ4dPUayxp9naSnNVJqP+KoS31M1hoU01tr0B/MSJ9pW9yhPy2lkidkTDcOX8I9hJtLCW2NvUX/KdjHIBZadhOTXz6DwjqNb+k0wjYhlU2vdug299I/gqQANV9APqeQEkUOHU0Gd9FG5PPnKDi3FBWawB7tPhUczyJHOAGU7VVO+xObNfwk7GwubKv/FSJZ8CxY/lt0f89/1lQlPvK1cnmot7MAP35xeF1MuZDoQf3+X1k8c05OPoecaSZv2bJVzbA/lMn2w7Osa64iiwBZQQDorZfu35H109Jpu9FRARvlBhhWFVTh2+Ldb9RKOKfDEUq5R49xd6hqEVFKMPukWIH636yHPWcZw6nWXJWQMAxHMMvSzDVf3vMzxjsE6kth3zruFfRh5ZhofkJN4nHoN9uWYyJHcVhnpsUdSrDcEWP9x5xqTNHsJhmqNlW219egl7Q4UKNRWD5treG2v9P6SH2dTxM3O1h+Z/KWTs1RjlGYqLkXtpzM5sspOWq6LwSUdvJb4msFS4N2PIbmU/FEJS+m17bmOVqiBQAdRqSCflIVWsMuUk2P71kYQp2Uk7RWU1LGwB6nyE4Zbdb+3KFU5SVDXF99dZwx0nZRzDoqr5wjF4Q1CwEcsYQmgiRSqWN+X70j9ermbW2u1htCEm0ON0lIawPt/eTsbhzTC1FN1e/XQ8xrCEnJ/2QyXDGC4a2nKcNlA135QhNS5oW+DvP4cw/vG1qaawhCjCVhDc6ybRS9REG7sq/wDIgfrCEm1cqKro9YcAWUbCwHoosJB48/cvh8VfZu6qeaNofWxKn2hCelHs55FhjMENyD/ta39pWIvTP6llP0IhCOhSXRwBbqPW36SeuEp0VLNrz+USEywMnx7i74h8q6IDt185XVG8OUAXva8IR0YVZRlaqEtfJY36BllY9fMc4Pi/O0ITz8jccraOmrijR8D4ldQOn68pOxeJCsHFwQd/084QnoI5TQYV0xCCrl12I21jOM8J7tL35knbyEWEwxlL2g4KuJpFWtnAJR7C6tvbTkeYnkoF9IQk8i5GiaCpwerQoK7AAVCTcEE2FtP31jODpsL1Kf3dztv5GEJxSfb/ACXap0OV6YRUOYl3BJW3hGuljfWQ8YGU5W0bpodDqNosJsewXRCq+cSgF1zE2sdhrflEhLeCbObQhCAH/9k=);
+    background-size: cover;
+    background-position: center center;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.nth-p3:hover {
+    transform: translate(0, 20px);
+}
+
+
+.packages1 .nth-p4 {
+    background-color: #d55454;
+    height: 400px;
+    width: 400px;
+    background-image: url(https://travelandtours.pk/wp-content/uploads/2019/01/corporate.jpg);
+    background-size: cover;
+    background-position: center center;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease;
+
+}
+
+.nth-p4:hover {
+    transform: translate(0, 20px);
+}
+
+.packages1 .nth-p5 {
+    background-color: #d55454;
+    height: 400px;
+    width: 400px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt_3L8Z_TiIL6lDYa3kqmAmJLwJaPEDYssWw&s);
+    background-size: cover;
+    background-position: center center;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease;
+
+
+}
+
+.nth-p5:hover {
+    transform: translate(0, 20px);
+}
+
+.packages1 .nth-p6 {
+    background-color: #d55454;
+    height: 400px;
+    width: 400px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe6fhvjiPyvEbyAPSby5UqXx40f9_WFKJdbQ&s);
+    background-size: cover;
+    background-position: center center;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease;
+
+}
+
+.nth-p6:hover {
+    transform: translate(0, 20px);
+}
+
+
+.iconsrow {
+    height: 100px;
+    width: auto;
+    margin: 90px;
+    background-color: #6ab7f6;
+    display: flex;
+    justify-content: center;
+}
+
+.iconsrow .nth_icon {
+    margin: 10px 30px;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+
+}
+
+.nth_icon img {
+    width: 60px;
+    height: auto;
+    margin: 10px;
+}
+
+.nth_icon:hover {
+    color: rgb(255, 166, 0);
+    transform: scale(1.2);
+}
+
+footer img {
+    height: 113px;
+    width: auto;
+    position: relative;
+    top: 4px;
+    /* opacity: 0.5; */
+}
+
+footer .foot {
+    height: 200px;
+    width: auto;
+    background-color: rgb(66, 57, 57);
+    display: flex;
+    color: white;
+}
+
+.foot .address {
+    margin: 10px 40px;
+}
+
+.address em:hover {
+    color: #6ab7f6;
+    cursor: pointer;
+}
+
+.foot .socials {
+    margin: 10px 60px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.foot h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: orange;
+}
+
+.socials button {
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    background-color: #6ab7f6;
+    margin: 4px;
+}
+
+.socials .social-icon {
+    gap: 100px;
+    color: #ffffff;
+    /* Default color */
+    font-size: 20px;
+    /* Icon size */
+    text-decoration: none;
+    /* Remove underline */
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: orange;
+}
+
+footer .strap {
+    height: 30px;
+    width: auto;
+    background-color: rgb(78, 76, 76);
+    display: flex;
+    align-items: center;
+}
+
+footer .strap p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0px 200px;
+    color: rgb(165, 162, 162);
+}
+
+.strap :nth-child(2):hover {
+    color: white;
+    cursor: pointer;
+}
